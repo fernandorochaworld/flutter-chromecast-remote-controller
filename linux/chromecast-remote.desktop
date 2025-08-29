@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Chromecast Remote
+Comment=Control your Chromecast devices from your Linux desktop
+Exec=/var/projects/fernando/flutter/remote_control/build/linux/x64/release/bundle/remote_control
+Icon=/var/projects/fernando/flutter/remote_control/assets/icon.png
+Terminal=false
+Categories=AudioVideo;Network;RemoteAccess;

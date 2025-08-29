@@ -1,0 +1,14 @@
+# Flutter Configuration
+# This file configures Flutter to prioritize Linux as the default platform
+
+# Preferred device order (Linux first)
+device-type: linux
+
+# Default target platform
+target-platform: linux-x64
+
+# Enable desktop support by default
+enable-desktop: true
+
+# Flutter web renderer (for web builds)
+web-renderer: canvaskit
